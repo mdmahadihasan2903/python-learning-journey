@@ -24,7 +24,7 @@ The primary goals of this repository are to:
 
 # 📚 Learning Roadmap
 
-* [ ] Python Basics
+* [x] Python Basics
 * [ ] Control Flow
 * [ ] Loops
 * [ ] Functions
